@@ -1,3 +1,27 @@
-kumoai-print-size
+# 照片打印尺寸计算器
 
-Print-size calculator site (kumoai.cc.cd). Static HTML, no build step.
+**网站：[kumoai.cc.cd](https://kumoai.cc.cd/)**
+
+如果网址打不开，下载本仓库后，用浏览器打开 `index.html` 就能在本地使用。不需要安装软件，也不需要上传照片。
+
+这个工具回答两个问题：**这张照片能印多大？要印指定尺寸，需要多少像素？** 适合冲印照片、选相框、做海报前快速估算。
+
+## 怎么用
+
+打开首页，在照片属性里找到宽和高，填入 **Pixel width** 和 **Pixel height**。结果会同时列出在 300、200、150 PPI 下的宽和高，单位有英寸和厘米。PPI 是每英寸放多少像素；同一张照片印得越大，PPI 就越低。
+
+例如，一张 **6000 × 4000 像素**的照片，按 **300 PPI** 约能印 **20 × 13.33 英寸**（约 **50.8 × 33.87 厘米**）。如果要印满 **16 × 20 英寸**相框，因为照片和相框的宽高比不同，还需裁掉一部分，或留白保留完整画面。
+
+## 还有哪些工具
+
+- [打印尺寸计算](index.html)：输入原图像素，估算能印多大。
+- [宽高比与裁切](aspect-ratio-calculator.html)：对照常见相框尺寸，看印满时会裁掉多少。
+- [像素、英寸与 PPI 换算](dpi-ppi-calculator.html)：知道其中两项，就能反算第三项。
+- [百万像素换算](megapixels-to-resolution.html)：用总像素数和宽高比估算图片的长宽像素。
+- 常见尺寸参考：[8 × 10](print-size/8x10.html)、[11 × 14](print-size/11x14.html)、[16 × 20](print-size/16x20.html)、[24 × 36 英寸](print-size/24x36.html)、[A4 / A3](print-size/a4.html)，以及 [iPhone 照片](print-size/iphone.html)。
+
+结果是尺寸估算，不是印刷质量保证。对焦、压缩、观看距离和打印工艺也会影响成品。工具只计算数值，不会裁剪、放大或修改照片。
+
+## 本地使用与部署
+
+网站界面目前是英文。下载并解压仓库后，保留子目录结构，直接打开 `index.html`。页面由 HTML、CSS 和 JavaScript 组成，没有构建步骤；部署时可把仓库文件放到静态网站托管服务上。
